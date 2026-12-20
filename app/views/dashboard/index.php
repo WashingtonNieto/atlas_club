@@ -24,6 +24,16 @@
                 <i class="bi bi-trophy-fill me-1"></i> Gamificación
             </a>
 
+            <a href="<?= BASE_URL ?>/reporte/index" class="btn btn-success btn-sm">
+                <i class="bi bi-graph-up-arrow me-1"></i> Reportes
+            </a>
+            <a href="<?= BASE_URL ?>/inventario/index" class="btn btn-outline-dark btn-sm">
+                <i class="bi bi-tools me-1"></i> Inventario
+            </a>
+            <a href="<?= BASE_URL ?>/nutricion/index" class="btn btn-outline-danger btn-sm">
+                <i class="bi bi-heart-pulse me-1"></i> Nutrición
+            </a>
+
         <?php endif; ?>
 
 

@@ -1,7 +1,7 @@
 </main>
 <footer class="bg-white border-top py-3 mt-auto">
     <div class="container text-center text-muted small">
-        &copy; <?= date('Y') ?> <?= APP_NAME ?> &middot; Plataforma Web y Móvil (PWA)
+        &copy; <?= date('Y') ?> <?= APP_NAME ?> &middot; Washington Nieto Web
     </div>
 </footer>
 

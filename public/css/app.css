@@ -10,3 +10,8 @@ body {
 .card {
     transition: transform 0.15s ease-in-out;
 }
+
+.object-fit-cover {
+    object-fit: cover;
+    object-position: center;
+}
