@@ -16,7 +16,20 @@
             <a href="<?= BASE_URL ?>/afiliado/index" class="btn btn-dark btn-sm">
                 <i class="bi bi-people-fill me-1"></i> Afiliados
             </a>
+
+            <a href="<?= BASE_URL ?>/rutina/index" class="btn btn-outline-primary btn-sm">
+                <i class="bi bi-clipboard2-pulse me-1"></i> Rutinas
+            </a>
+            <a href="<?= BASE_URL ?>/gamificacion/index" class="btn btn-warning btn-sm">
+                <i class="bi bi-trophy-fill me-1"></i> Gamificación
+            </a>
+
         <?php endif; ?>
+
+
+
+
+
     </div>
 </div>
 
