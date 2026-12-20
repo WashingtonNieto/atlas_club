@@ -45,4 +45,16 @@
             </div>
         </div>
     </div>
+
+    <div class="mb-4 d-flex gap-2 flex-wrap">
+        <?php if (in_array($user['rol_nombre'], ['Administrador', 'Recepcionista'], true)): ?>
+            <a href="<?= BASE_URL ?>/afiliado/index" class="btn btn-dark">
+                <i class="bi bi-people-fill me-1"></i> Gestionar Afiliados
+            </a>
+            <a href="<?= BASE_URL ?>/afiliado/crear" class="btn btn-outline-dark">
+                <i class="bi bi-person-plus-fill me-1"></i> Nuevo Afiliado
+            </a>
+        <?php endif; ?>
+    </div>
+
 </div>
