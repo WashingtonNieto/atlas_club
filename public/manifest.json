@@ -1,0 +1,23 @@
+{
+  "name": "Atlas Performance Club",
+  "short_name": "Atlas Club",
+  "description": "Sistema Integral de Gestión Deportiva, Fidelización y Gamificación",
+  "start_url": "/atlas_club/public/",
+  "scope": "/atlas_club/public/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f8f9fa",
+  "theme_color": "#111827",
+  "icons": [
+    {
+      "src": "img/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "img/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
