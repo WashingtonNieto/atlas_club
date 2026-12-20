@@ -4,6 +4,7 @@ session_start();
 require_once __DIR__ . '/../app/config/config.php';
 require_once __DIR__ . '/../app/config/database.php';
 require_once __DIR__ . '/../app/helpers/csrf.php';
+require_once __DIR__ . '/../app/helpers/auth.php';
 
 // Obtener y sanitizar la URL solicitada
 $url = isset($_GET['url']) ? trim($_GET['url'], '/') : 'home/index';

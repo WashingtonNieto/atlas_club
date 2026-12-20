@@ -23,7 +23,21 @@
         <a class="navbar-brand fw-bold" href="<?= BASE_URL ?>">
             <i class="bi bi-trophy-fill text-warning me-2"></i><?= APP_NAME ?>
         </a>
+        <div class="ms-auto d-flex align-items-center gap-2">
+            <?php if (isLoggedIn()): ?>
+                <a href="<?= BASE_URL ?>/dashboard/index" class="btn btn-sm btn-outline-light">
+                    <i class="bi bi-speedometer2 me-1"></i> Panel
+                </a>
+                <a href="<?= BASE_URL ?>/auth/logout" class="btn btn-sm btn-warning">
+                    <i class="bi bi-box-arrow-right"></i> Salir
+                </a>
+            <?php else: ?>
+                <a href="<?= BASE_URL ?>/auth/login" class="btn btn-sm btn-outline-light">Iniciar sesión</a>
+                <a href="<?= BASE_URL ?>/auth/register" class="btn btn-sm btn-warning">Registrarse</a>
+            <?php endif; ?>
+        </div>
     </div>
 </nav>
+
 <main class="container my-4 flex-grow-1">
     
