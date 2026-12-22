@@ -1,7 +1,11 @@
 </main>
-<footer class="bg-white border-top py-3 mt-auto">
-    <div class="container text-center text-muted small">
-        &copy; <?= date('Y') ?> <?= APP_NAME ?> &middot; Washington Nieto Web
+<footer class="bg-dark text-white text-center py-3 mt-auto">
+    <div class="container">
+        <small>
+            &copy; <?= date('Y') ?>
+            <i class="bi bi-trophy-fill text-warning mx-1"></i>
+            <strong>Atlas Performance Club</strong> &middot; Washington Nieto Web
+        </small>
     </div>
 </footer>
 

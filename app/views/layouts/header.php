@@ -6,7 +6,7 @@
     <title><?= htmlspecialchars(($pageTitle ?? 'Inicio') . ' | ' . APP_NAME, ENT_QUOTES, 'UTF-8') ?></title>
 
     <!-- PWA Meta Tags -->
-    <link rel="manifest" href="<?= BASE_URL ?>/manifest.json">
+    <link rel="manifest" href="<?= BASE_URL ?>/manifest.json?v=3">
     <meta name="theme-color" content="#111827">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -35,6 +35,9 @@
                 <a href="<?= BASE_URL ?>/auth/login" class="btn btn-sm btn-outline-light">Iniciar sesión</a>
                 <a href="<?= BASE_URL ?>/auth/register" class="btn btn-sm btn-warning">Registrarse</a>
             <?php endif; ?>
+            <button id="btnInstallPwa" type="button" class="btn btn-sm btn-outline-warning d-none">
+                <i class="bi bi-download me-1"></i> Instalar App
+            </button>            
         </div>
     </div>
 </nav>

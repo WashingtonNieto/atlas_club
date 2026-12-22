@@ -40,6 +40,8 @@ class AfiliadoController {
             }
 
             $id = $this->model->create([
+                'usuario_id'          => $_POST['usuario_id'] ?? null,
+                'email'               => trim($_POST['email'] ?? ''),
                 'documento_tipo'      => $_POST['documento_tipo'] ?? 'CC',
                 'documento_numero'    => $docNum,
                 'nombres'             => trim($_POST['nombres']),
@@ -58,6 +60,7 @@ class AfiliadoController {
             exit;
         }
 
+        $usuariosDisponibles = $this->model->getUsuariosDisponibles();
         $pageTitle = 'Nuevo Afiliado';
         require_once APP_PATH . '/views/layouts/header.php';
         require_once APP_PATH . '/views/afiliados/form.php';
@@ -87,6 +90,8 @@ class AfiliadoController {
             }
 
             $this->model->update($id, [
+                'usuario_id'          => $_POST['usuario_id'] ?? null,
+                'email'               => trim($_POST['email'] ?? ''),
                 'documento_tipo'      => $_POST['documento_tipo'] ?? 'CC',
                 'documento_numero'    => $docNum,
                 'nombres'             => trim($_POST['nombres']),
@@ -104,6 +109,7 @@ class AfiliadoController {
             exit;
         }
 
+        $usuariosDisponibles = $this->model->getUsuariosDisponibles($afiliado['usuario_id'] ? (int)$afiliado['usuario_id'] : null);
         $pageTitle = 'Editar Afiliado';
         require_once APP_PATH . '/views/layouts/header.php';
         require_once APP_PATH . '/views/afiliados/form.php';

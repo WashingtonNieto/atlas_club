@@ -14,7 +14,7 @@ class Avanzado {
                 INNER JOIN afiliados a ON p.afiliado_id = a.id
                 INNER JOIN membresias m ON p.membresia_id = m.id
                 INNER JOIN planes pl ON m.plan_id = pl.id
-                WHERE DATE_FORMAT(p.fecha_pago, '%Y-%m') = :mes
+                WHERE DATE_FORMAT(fecha_pago, '%Y-%m') COLLATE utf8mb4_unicode_ci = :mes COLLATE utf8mb4_unicode_ci
                 ORDER BY p.fecha_pago DESC";
         $stmt = $this->db->prepare($sql);
         $stmt->execute([':mes' => $anioMes]);
@@ -24,7 +24,7 @@ class Avanzado {
     public function getResumenPorMetodo(string $anioMes): array {
         $sql = "SELECT metodo_pago, COUNT(*) AS cantidad, COALESCE(SUM(monto), 0) AS total
                 FROM pagos
-                WHERE DATE_FORMAT(fecha_pago, '%Y-%m') = :mes
+                WHERE DATE_FORMAT(fecha_pago, '%Y-%m') COLLATE utf8mb4_unicode_ci = :mes COLLATE utf8mb4_unicode_ci
                 GROUP BY metodo_pago";
         $stmt = $this->db->prepare($sql);
         $stmt->execute([':mes' => $anioMes]);

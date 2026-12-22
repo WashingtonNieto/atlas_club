@@ -1,4 +1,4 @@
-const CACHE_NAME = 'atlas-club-v1';
+const CACHE_NAME = 'atlas-club-v3';
 const STATIC_ASSETS = [
     './',
     './css/app.css',

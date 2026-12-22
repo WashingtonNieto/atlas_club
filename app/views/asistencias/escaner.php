@@ -118,8 +118,18 @@ document.getElementById('formManualQr').addEventListener('submit', (e) => {
 });
 
 const html5QrcodeScanner = new Html5QrcodeScanner(
-    "qr-reader",
-    { fps: 10, qrbox: { width: 220, height: 220 } },
+    "reader",
+    {
+        fps: 15,
+        qrbox: { width: 280, height: 280 },
+        aspectRatio: 1.0,
+        useBarCodeDetectorIfSupported: true,
+        formatsToSupport: [ Html5QrcodeSupportedFormats.QR_CODE ],
+        videoConstraints: {
+            facingMode: "environment",
+            focusMode: "continuous"
+        }
+    },
     false
 );
 html5QrcodeScanner.render((decodedText) => procesarToken(decodedText));

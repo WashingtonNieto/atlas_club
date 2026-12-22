@@ -63,6 +63,23 @@
                             <label class="form-label">Teléfono de emergencia</label>
                             <input type="text" name="telefono_emergencia" class="form-control" value="<?= htmlspecialchars($afiliado['telefono_emergencia'] ?? '') ?>">
                         </div>
+
+                        <!-- Nuevo campo: Vinculación con la cuenta de usuario -->
+                        <div class="col-12">
+                            <label for="usuario_id" class="form-label">Cuenta de usuario vinculada</label>
+                            <select name="usuario_id" id="usuario_id" class="form-select">
+                                <option value="">-- Sin vincular --</option>
+                                <?php foreach (($usuariosDisponibles ?? []) as $u): ?>
+                                    <option value="<?= (int)$u['id'] ?>"
+                                        <?= (isset($afiliado['usuario_id']) && (int)$afiliado['usuario_id'] === (int)$u['id']) ? 'selected' : '' ?>>
+                                        <?= htmlspecialchars($u['email']) ?>
+                                    </option>
+                                <?php endforeach; ?>
+                            </select>
+                            <div class="form-text">
+                                Permite que el afiliado inicie sesión, vea sus puntos y registre su asistencia escaneando el QR diario.
+                            </div>
+                        </div>
                     </div>
 
                     <div class="mt-4 d-flex gap-2">

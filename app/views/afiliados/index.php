@@ -3,9 +3,16 @@
         <h1 class="h3 fw-bold mb-0"><i class="bi bi-people-fill me-2 text-primary"></i>Afiliados</h1>
         <p class="text-muted small mb-0">Gestión de miembros, estado de membresía y códigos QR únicos.</p>
     </div>
-    <a href="<?= BASE_URL ?>/afiliado/crear" class="btn btn-dark">
-        <i class="bi bi-person-plus-fill me-1"></i> Nuevo Afiliado
-    </a>
+    
+    <div class="d-flex gap-2">
+        <a href="<?= BASE_URL ?>/afiliado/crear" class="btn btn-primary btn-sm">
+            <i class="bi bi-person-plus-fill me-1"></i> Nuevo Afiliado
+        </a>
+        <a href="<?= BASE_URL ?>/dashboard/index" class="btn btn-outline-secondary btn-sm">
+            Volver al Panel
+        </a>
+    </div>
+
 </div>
 
 <div class="card border-0 shadow-sm">

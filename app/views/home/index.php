@@ -1,23 +1,25 @@
-<!-- Banner Hero Carrusel - Atlas Performance Club -->
-<div id="atlasHeroCarousel" class="carousel slide carousel-fade rounded-4 overflow-hidden shadow mb-4" data-bs-ride="carousel" data-bs-interval="4500">
+<!-- Banner Hero Carrusel (1 Video + 3 Fotos) - Atlas Performance Club -->
+<div id="atlasHeroCarousel" class="carousel slide carousel-fade rounded-4 overflow-hidden shadow mb-4" data-bs-ride="carousel" data-bs-interval="6000">
+    <!-- Indicadores (4 slides: 0 a 3) -->
     <div class="carousel-indicators">
-        <button type="button" data-bs-target="#atlasHeroCarousel" data-bs-slide-to="0" class="active"></button>
-        <button type="button" data-bs-target="#atlasHeroCarousel" data-bs-slide-to="1"></button>
-        <button type="button" data-bs-target="#atlasHeroCarousel" data-bs-slide-to="2"></button>
+        <button type="button" data-bs-target="#atlasHeroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#atlasHeroCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#atlasHeroCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        <button type="button" data-bs-target="#atlasHeroCarousel" data-bs-slide-to="3" aria-label="Slide 4"></button>
     </div>
 
     <div class="carousel-inner">
-        <!-- Slide 1: Imagen (o Video MP4 opcional) -->
-        <div class="carousel-item active position-relative" style="height: 430px; background-color: #111827;">
-            <img src="<?= BASE_URL ?>/img/banner/banner1.jpg"
-                 class="d-block w-100 h-100 object-fit-cover"
-                 alt="Atlas Performance Club - Entrenamiento"
-                 onerror="this.style.display='none';">
-            <!-- Opción si prefieres video MP4 descargado de Instagram:
-            <video class="d-block w-100 h-100 object-fit-cover" autoplay muted loop playsinline>
-                <source src="<?= BASE_URL ?>/img/banner/atlas_promo.mp4" type="video/mp4">
+        <!-- Slide 1: Video MP4 -->
+        <div class="carousel-item active position-relative" style="height: 430px; background-color: #111827;" data-bs-interval="10000">
+            <video class="d-block w-100 h-100 object-fit-cover"
+                   autoplay
+                   muted
+                   loop
+                   playsinline
+                   poster="<?= BASE_URL ?>/img/banner/banner1.jpg">
+                <source src="<?= BASE_URL ?>/img/banner/video.mp4" type="video/mp4">
+                Tu navegador no soporta la reproducción de video.
             </video>
-            -->
             <div class="position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center"
                  style="background: linear-gradient(90deg, rgba(17,24,39,0.88) 0%, rgba(17,24,39,0.45) 60%, rgba(17,24,39,0.2) 100%);">
                 <div class="container px-4 px-md-5 text-white">
@@ -49,7 +51,30 @@
             </div>
         </div>
 
-        <!-- Slide 2 -->
+        <!-- Slide 2: Foto 1 -->
+        <div class="carousel-item position-relative" style="height: 430px; background-color: #111827;">
+            <img src="<?= BASE_URL ?>/img/banner/banner3.jpg"
+                 class="d-block w-100 h-100 object-fit-cover"
+                 alt="Atlas Performance Club - Entrenamiento"
+                 onerror="this.style.display='none';">
+            <div class="position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center"
+                 style="background: linear-gradient(90deg, rgba(17,24,39,0.88) 0%, rgba(17,24,39,0.45) 60%, rgba(17,24,39,0.2) 100%);">
+                <div class="container px-4 px-md-5 text-white">
+                    <span class="badge bg-warning text-dark fw-semibold mb-2">
+                        <i class="bi bi-lightning-charge-fill me-1"></i> Alto Rendimiento
+                    </span>
+                    <h2 class="display-5 fw-bold mb-2">Entrena con propósito.<br>Mide tu progreso.</h2>
+                    <p class="lead text-white-50 mb-4 col-lg-7">
+                        Accede con tu código QR desde el celular y lleva el control real de tus rutinas, asistencias y metas.
+                    </p>
+                    <a href="<?= BASE_URL ?>/auth/register" class="btn btn-warning fw-semibold px-4">
+                        <i class="bi bi-person-plus me-1"></i> Únete al Club
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 3: Foto 2 -->
         <div class="carousel-item position-relative" style="height: 430px; background-color: #1f2937;">
             <img src="<?= BASE_URL ?>/img/banner/banner2.jpg"
                  class="d-block w-100 h-100 object-fit-cover"
@@ -70,9 +95,9 @@
             </div>
         </div>
 
-        <!-- Slide 3 -->
+        <!-- Slide 4: Foto 3 -->
         <div class="carousel-item position-relative" style="height: 430px; background-color: #0f172a;">
-            <img src="<?= BASE_URL ?>/img/banner/banner3.jpg"
+            <img src="<?= BASE_URL ?>/img/banner/banner1.jpg"
                  class="d-block w-100 h-100 object-fit-cover"
                  alt="Atlas Performance Club - Rangos y Camisetas"
                  onerror="this.style.display='none';">
@@ -99,6 +124,8 @@
         <span class="carousel-control-next-icon"></span>
     </button>
 </div>
+
+
 
 <!-- Tarjetas de pilares del club -->
 <div class="row g-3 mb-4">
